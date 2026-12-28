@@ -1,0 +1,1541 @@
+[
+  {
+    "kind": "sammamish",
+    "pse_peak": 3578,
+    "pse_peak_t": 1628731064,
+    "sam_peak": 1553,
+    "sam_peak_t": 1628731064,
+    "sam_start": 1628731064,
+    "sam_clear": 1628734081,
+    "sam_restore_h": 0.84,
+    "sam_hours_above": 0.84,
+    "sam_ep_peak": 1553,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2021-08-11 18:17",
+        "2021-08-11 19:08",
+        1553
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 3932,
+    "start": 1628731064,
+    "end": 1628734081
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 3160,
+    "pse_peak_t": 1628884565,
+    "sam_peak": 2869,
+    "sam_peak_t": 1628880944,
+    "sam_start": 1628880944,
+    "sam_clear": 1628911698,
+    "sam_restore_h": 8.54,
+    "sam_hours_above": 8.54,
+    "sam_ep_peak": 2869,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2021-08-13 11:55",
+        "2021-08-13 20:28",
+        2869
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 16789,
+    "start": 1628880944,
+    "end": 1628911698
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 86328,
+    "pse_peak_t": 1631946632,
+    "sam_peak": 3184,
+    "sam_peak_t": 1631946632,
+    "pse_start": 1631898506,
+    "pse_clear": 1632103897,
+    "pse_restore_h": 57.05,
+    "pse_hours_above": 45.74,
+    "pse_ep_peak": 86328,
+    "sam_start": 1631944551,
+    "sam_clear": 1632019551,
+    "sam_restore_h": 20.83,
+    "sam_hours_above": 20.83,
+    "sam_ep_peak": 3184,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2021-09-17 22:55",
+        "2021-09-18 19:45",
+        3184
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 1463727,
+    "start": 1631898506,
+    "end": 1632103897
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 28740,
+    "pse_peak_t": 1632771371,
+    "sam_peak": 0,
+    "sam_peak_t": 1632746640,
+    "pse_start": 1632748197,
+    "pse_clear": 1632774402,
+    "pse_restore_h": 7.28,
+    "pse_hours_above": 1.9,
+    "pse_ep_peak": 28740,
+    "gaps": [],
+    "pse_cust_hours": 50729,
+    "start": 1632748197,
+    "end": 1632774402
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 85925,
+    "pse_peak_t": 1635117977,
+    "sam_peak": 20802,
+    "sam_peak_t": 1635096658,
+    "pse_start": 1635087362,
+    "pse_clear": 1635333758,
+    "pse_restore_h": 68.44,
+    "pse_hours_above": 51.65,
+    "pse_ep_peak": 85925,
+    "sam_start": 1635093732,
+    "sam_clear": 1635154007,
+    "sam_restore_h": 16.74,
+    "sam_hours_above": 16.74,
+    "sam_ep_peak": 20802,
+    "sam_episodes": 2,
+    "sam_episodes_list": [
+      [
+        "2021-10-24 09:42",
+        "2021-10-25 02:26",
+        20802
+      ],
+      [
+        "2021-10-25 14:23",
+        "2021-10-25 22:23",
+        267
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 1474411,
+    "start": 1635087362,
+    "end": 1635333758
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 26921,
+    "pse_peak_t": 1636476328,
+    "sam_peak": 10,
+    "sam_peak_t": 1636500388,
+    "pse_start": 1636436174,
+    "pse_clear": 1636520296,
+    "pse_restore_h": 23.37,
+    "pse_hours_above": 20.94,
+    "pse_ep_peak": 26921,
+    "gaps": [],
+    "pse_cust_hours": 245056,
+    "start": 1636436174,
+    "end": 1636520296
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 118140,
+    "pse_peak_t": 1637015198,
+    "sam_peak": 1380,
+    "sam_peak_t": 1636988148,
+    "pse_start": 1636983611,
+    "pse_clear": 1637251140,
+    "pse_restore_h": 74.31,
+    "pse_hours_above": 63.73,
+    "pse_ep_peak": 118140,
+    "sam_start": 1636975383,
+    "sam_clear": 1636994670,
+    "sam_restore_h": 5.36,
+    "sam_hours_above": 5.36,
+    "sam_ep_peak": 1380,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2021-11-15 03:23",
+        "2021-11-15 08:44",
+        1380
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 2091188,
+    "start": 1636975383,
+    "end": 1637251140
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 38377,
+    "pse_peak_t": 1639236511,
+    "sam_peak": 0,
+    "sam_peak_t": 1639211467,
+    "pse_start": 1639214829,
+    "pse_clear": 1639314503,
+    "pse_restore_h": 27.69,
+    "pse_hours_above": 21.49,
+    "pse_ep_peak": 38377,
+    "gaps": [],
+    "pse_cust_hours": 384096,
+    "start": 1639214829,
+    "end": 1639314503
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 48024,
+    "pse_peak_t": 1649127677,
+    "sam_peak": 4,
+    "sam_peak_t": 1649155323,
+    "pse_start": 1649061136,
+    "pse_clear": 1649154436,
+    "pse_restore_h": 25.92,
+    "pse_hours_above": 25.92,
+    "pse_ep_peak": 48024,
+    "gaps": [],
+    "pse_cust_hours": 420288,
+    "start": 1649061136,
+    "end": 1649154436
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 24647,
+    "pse_peak_t": 1652903753,
+    "sam_peak": 12615,
+    "sam_peak_t": 1652903753,
+    "pse_start": 1652903753,
+    "pse_clear": 1652943590,
+    "pse_restore_h": 11.07,
+    "pse_hours_above": 11.07,
+    "pse_ep_peak": 24647,
+    "sam_start": 1652903753,
+    "sam_clear": 1652931740,
+    "sam_restore_h": 7.77,
+    "sam_hours_above": 7.51,
+    "sam_ep_peak": 12615,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2022-05-18 12:55",
+        "2022-05-18 20:42",
+        12615
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 148998,
+    "start": 1652903753,
+    "end": 1652943590
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2057,
+    "pse_peak_t": 1654482028,
+    "sam_peak": 1966,
+    "sam_peak_t": 1654482028,
+    "sam_start": 1654482028,
+    "sam_clear": 1654489048,
+    "sam_restore_h": 1.95,
+    "sam_hours_above": 1.95,
+    "sam_ep_peak": 1966,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2022-06-05 19:20",
+        "2022-06-05 21:17",
+        1966
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 4008,
+    "start": 1654482028,
+    "end": 1654489048
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2973,
+    "pse_peak_t": 1657797340,
+    "sam_peak": 2930,
+    "sam_peak_t": 1657797340,
+    "sam_start": 1657797340,
+    "sam_clear": 1657806493,
+    "sam_restore_h": 2.54,
+    "sam_hours_above": 2.54,
+    "sam_ep_peak": 2930,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2022-07-14 04:15",
+        "2022-07-14 06:48",
+        2930
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 7489,
+    "start": 1657797340,
+    "end": 1657806493
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2967,
+    "pse_peak_t": 1662381899,
+    "sam_peak": 1993,
+    "sam_peak_t": 1662361539,
+    "sam_start": 1662361539,
+    "sam_clear": 1662394621,
+    "sam_restore_h": 9.19,
+    "sam_hours_above": 9.19,
+    "sam_ep_peak": 1993,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2022-09-05 00:05",
+        "2022-09-05 09:17",
+        1993
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 18907,
+    "start": 1662361539,
+    "end": 1662394621
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2392,
+    "pse_peak_t": 1663173808,
+    "sam_peak": 1969,
+    "sam_peak_t": 1663165230,
+    "sam_start": 1663165230,
+    "sam_clear": 1663178063,
+    "sam_restore_h": 3.56,
+    "sam_hours_above": 3.56,
+    "sam_ep_peak": 1969,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2022-09-14 07:20",
+        "2022-09-14 10:54",
+        1969
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 8317,
+    "start": 1663165230,
+    "end": 1663178063
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 115259,
+    "pse_peak_t": 1667631227,
+    "sam_peak": 15889,
+    "sam_peak_t": 1667626410,
+    "pse_start": 1667590376,
+    "pse_clear": 1667953748,
+    "pse_restore_h": 100.94,
+    "pse_hours_above": 94.87,
+    "pse_ep_peak": 115259,
+    "sam_start": 1667611009,
+    "sam_clear": 1667719986,
+    "sam_restore_h": 30.27,
+    "sam_hours_above": 30.27,
+    "sam_ep_peak": 15889,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2022-11-04 18:16",
+        "2022-11-06 00:33",
+        15889
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 2579236,
+    "start": 1667590376,
+    "end": 1667953748
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 48393,
+    "pse_peak_t": 1669801955,
+    "sam_peak": 198,
+    "sam_peak_t": 1669809169,
+    "pse_start": 1669772720,
+    "pse_clear": 1669919796,
+    "pse_restore_h": 40.85,
+    "pse_hours_above": 27.62,
+    "pse_ep_peak": 48393,
+    "gaps": [],
+    "pse_cust_hours": 613618,
+    "start": 1669772720,
+    "end": 1669919796
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1953,
+    "pse_peak_t": 1671335553,
+    "sam_peak": 1699,
+    "sam_peak_t": 1671335553,
+    "sam_start": 1671334364,
+    "sam_clear": 1671338038,
+    "sam_restore_h": 1.02,
+    "sam_hours_above": 1.02,
+    "sam_ep_peak": 1699,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2022-12-17 19:32",
+        "2022-12-17 20:33",
+        1699
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 1795,
+    "start": 1671334364,
+    "end": 1671338038
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 71103,
+    "pse_peak_t": 1672072610,
+    "sam_peak": 2023,
+    "sam_peak_t": 1672086758,
+    "pse_start": 1672029268,
+    "pse_clear": 1672288486,
+    "pse_restore_h": 72.0,
+    "pse_hours_above": 47.42,
+    "pse_ep_peak": 71103,
+    "sam_start": 1672069956,
+    "sam_clear": 1672107975,
+    "sam_restore_h": 10.56,
+    "sam_hours_above": 10.56,
+    "sam_ep_peak": 2023,
+    "sam_episodes": 2,
+    "sam_episodes_list": [
+      [
+        "2022-12-26 07:52",
+        "2022-12-26 18:26",
+        2023
+      ],
+      [
+        "2022-12-27 20:16",
+        "2022-12-27 23:52",
+        357
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 981758,
+    "start": 1672029268,
+    "end": 1672288486
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 21995,
+    "pse_peak_t": 1672917321,
+    "sam_peak": 1846,
+    "sam_peak_t": 1672902923,
+    "pse_start": 1672875174,
+    "pse_clear": 1672969522,
+    "pse_restore_h": 26.21,
+    "pse_hours_above": 26.21,
+    "pse_ep_peak": 21995,
+    "sam_start": 1672883088,
+    "sam_clear": 1672908761,
+    "sam_restore_h": 7.13,
+    "sam_hours_above": 7.13,
+    "sam_ep_peak": 1846,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2023-01-04 17:44",
+        "2023-01-05 00:52",
+        1846
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 360239,
+    "start": 1672875174,
+    "end": 1672969522
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 28680,
+    "pse_peak_t": 1673286750,
+    "sam_peak": 1864,
+    "sam_peak_t": 1673364992,
+    "pse_start": 1673281076,
+    "pse_clear": 1673325286,
+    "pse_restore_h": 12.28,
+    "pse_hours_above": 12.28,
+    "pse_ep_peak": 28680,
+    "sam_start": 1673281076,
+    "sam_clear": 1673368778,
+    "sam_restore_h": 24.36,
+    "sam_hours_above": 17.34,
+    "sam_ep_peak": 1864,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2023-01-09 08:17",
+        "2023-01-10 08:39",
+        1864
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 200397,
+    "start": 1673281076,
+    "end": 1673368778
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 5641,
+    "pse_peak_t": 1683054881,
+    "sam_peak": 5252,
+    "sam_peak_t": 1683054881,
+    "pse_start": 1683054881,
+    "pse_clear": 1683059560,
+    "pse_restore_h": 1.3,
+    "pse_hours_above": 1.3,
+    "pse_ep_peak": 5641,
+    "sam_start": 1683054881,
+    "sam_clear": 1683064351,
+    "sam_restore_h": 2.63,
+    "sam_hours_above": 2.63,
+    "sam_ep_peak": 5252,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2023-05-02 12:14",
+        "2023-05-02 14:52",
+        5252
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 8975,
+    "start": 1683054881,
+    "end": 1683064351
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 29245,
+    "pse_peak_t": 1699697714,
+    "sam_peak": 149,
+    "sam_peak_t": 1699727550,
+    "pse_start": 1699683367,
+    "pse_clear": 1699795952,
+    "pse_restore_h": 31.27,
+    "pse_hours_above": 24.57,
+    "pse_ep_peak": 29245,
+    "gaps": [],
+    "pse_cust_hours": 366142,
+    "start": 1699683367,
+    "end": 1699795952
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 70629,
+    "pse_peak_t": 1704792764,
+    "sam_peak": 1956,
+    "sam_peak_t": 1704793946,
+    "pse_start": 1704782009,
+    "pse_clear": 1704874577,
+    "pse_restore_h": 25.71,
+    "pse_hours_above": 25.71,
+    "pse_ep_peak": 70629,
+    "sam_start": 1704790350,
+    "sam_clear": 1704867382,
+    "sam_restore_h": 21.4,
+    "sam_hours_above": 11.43,
+    "sam_ep_peak": 1956,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-01-09 00:52",
+        "2024-01-09 22:16",
+        1956
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 587519,
+    "start": 1704782009,
+    "end": 1704874577
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 3112,
+    "pse_peak_t": 1705457309,
+    "sam_peak": 1042,
+    "sam_peak_t": 1705449148,
+    "sam_start": 1705449148,
+    "sam_clear": 1705457309,
+    "sam_restore_h": 2.27,
+    "sam_hours_above": 2.27,
+    "sam_ep_peak": 1042,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-01-16 15:52",
+        "2024-01-16 18:08",
+        1042
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 3597,
+    "start": 1705449148,
+    "end": 1705457309
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 9915,
+    "pse_peak_t": 1705519953,
+    "sam_peak": 1924,
+    "sam_peak_t": 1705517548,
+    "pse_start": 1705518885,
+    "pse_clear": 1705558587,
+    "pse_restore_h": 11.03,
+    "pse_hours_above": 10.64,
+    "pse_ep_peak": 9915,
+    "sam_start": 1705517548,
+    "sam_clear": 1705521153,
+    "sam_restore_h": 1.0,
+    "sam_hours_above": 1.0,
+    "sam_ep_peak": 1924,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-01-17 10:52",
+        "2024-01-17 11:52",
+        1924
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 71752,
+    "start": 1705517548,
+    "end": 1705558587
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1471,
+    "pse_peak_t": 1705846494,
+    "sam_peak": 1094,
+    "sam_peak_t": 1705839427,
+    "sam_start": 1705839427,
+    "sam_clear": 1705848748,
+    "sam_restore_h": 2.59,
+    "sam_hours_above": 2.59,
+    "sam_ep_peak": 1094,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-01-21 04:17",
+        "2024-01-21 06:52",
+        1094
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 3910,
+    "start": 1705839427,
+    "end": 1705848748
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 36815,
+    "pse_peak_t": 1708002939,
+    "sam_peak": 0,
+    "sam_peak_t": 1707985962,
+    "pse_start": 1707988554,
+    "pse_clear": 1708060512,
+    "pse_restore_h": 19.99,
+    "pse_hours_above": 19.99,
+    "pse_ep_peak": 36815,
+    "gaps": [],
+    "pse_cust_hours": 357182,
+    "start": 1707988554,
+    "end": 1708060512
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 36707,
+    "pse_peak_t": 1709157147,
+    "sam_peak": 0,
+    "sam_peak_t": 1709152351,
+    "pse_start": 1709155949,
+    "pse_clear": 1709158497,
+    "pse_restore_h": 0.71,
+    "pse_hours_above": 0.71,
+    "pse_ep_peak": 36707,
+    "gaps": [],
+    "pse_cust_hours": 25184,
+    "start": 1709155949,
+    "end": 1709158497
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 26492,
+    "pse_peak_t": 1710027173,
+    "sam_peak": 0,
+    "sam_peak_t": 1710008145,
+    "pse_start": 1710011611,
+    "pse_clear": 1710084753,
+    "pse_restore_h": 20.32,
+    "pse_hours_above": 10.27,
+    "pse_ep_peak": 26492,
+    "gaps": [],
+    "pse_cust_hours": 171306,
+    "start": 1710011611,
+    "end": 1710084753
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 23522,
+    "pse_peak_t": 1713657153,
+    "sam_peak": 1978,
+    "sam_peak_t": 1713655955,
+    "pse_start": 1713652355,
+    "pse_clear": 1713674008,
+    "pse_restore_h": 6.01,
+    "pse_hours_above": 6.01,
+    "pse_ep_peak": 23522,
+    "sam_start": 1713618951,
+    "sam_clear": 1713663341,
+    "sam_restore_h": 12.33,
+    "sam_hours_above": 4.33,
+    "sam_ep_peak": 1978,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-04-20 06:15",
+        "2024-04-20 18:35",
+        1978
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 96922,
+    "start": 1713618951,
+    "end": 1713674008
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 29978,
+    "pse_peak_t": 1717418480,
+    "sam_peak": 333,
+    "sam_peak_t": 1717473145,
+    "pse_start": 1717385581,
+    "pse_clear": 1717457559,
+    "pse_restore_h": 19.99,
+    "pse_hours_above": 12.32,
+    "pse_ep_peak": 29978,
+    "sam_start": 1717471982,
+    "sam_clear": 1717478176,
+    "sam_restore_h": 1.72,
+    "sam_hours_above": 1.72,
+    "sam_ep_peak": 333,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-06-03 20:33",
+        "2024-06-03 22:16",
+        333
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 234148,
+    "start": 1717385581,
+    "end": 1717478176
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1846,
+    "pse_peak_t": 1723071145,
+    "sam_peak": 1673,
+    "sam_peak_t": 1723071145,
+    "sam_start": 1723071145,
+    "sam_clear": 1723076853,
+    "sam_restore_h": 1.59,
+    "sam_hours_above": 1.59,
+    "sam_ep_peak": 1673,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-08-07 15:52",
+        "2024-08-07 17:27",
+        1673
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 2988,
+    "start": 1723071145,
+    "end": 1723076853
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 27669,
+    "pse_peak_t": 1723965316,
+    "sam_peak": 733,
+    "sam_peak_t": 1724031724,
+    "pse_start": 1723954597,
+    "pse_clear": 1724052766,
+    "pse_restore_h": 27.27,
+    "pse_hours_above": 23.26,
+    "pse_ep_peak": 27669,
+    "sam_start": 1724027349,
+    "sam_clear": 1724048218,
+    "sam_restore_h": 5.8,
+    "sam_hours_above": 5.8,
+    "sam_ep_peak": 733,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-08-18 17:29",
+        "2024-08-18 23:16",
+        733
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 350547,
+    "start": 1723954597,
+    "end": 1724052766
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2055,
+    "pse_peak_t": 1727283206,
+    "sam_peak": 1542,
+    "sam_peak_t": 1727283206,
+    "sam_start": 1727283206,
+    "sam_clear": 1727289442,
+    "sam_restore_h": 1.73,
+    "sam_hours_above": 1.73,
+    "sam_ep_peak": 1542,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-09-25 09:53",
+        "2024-09-25 11:37",
+        1542
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 3157,
+    "start": 1727283206,
+    "end": 1727289442
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 42815,
+    "pse_peak_t": 1730795752,
+    "sam_peak": 0,
+    "sam_peak_t": 1730735553,
+    "pse_start": 1730738182,
+    "pse_clear": 1730819779,
+    "pse_restore_h": 22.67,
+    "pse_hours_above": 18.67,
+    "pse_ep_peak": 42815,
+    "gaps": [],
+    "pse_cust_hours": 293757,
+    "start": 1730738182,
+    "end": 1730819779
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 432805,
+    "pse_peak_t": 1732096353,
+    "sam_peak": 24787,
+    "sam_peak_t": 1732307718,
+    "pse_start": 1732058165,
+    "pse_clear": 1732590408,
+    "pse_restore_h": 147.85,
+    "pse_hours_above": 147.85,
+    "pse_ep_peak": 432805,
+    "sam_start": 1732054566,
+    "sam_clear": 1732575146,
+    "sam_restore_h": 144.61,
+    "sam_hours_above": 144.61,
+    "sam_ep_peak": 24787,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-11-19 14:16",
+        "2024-11-25 14:52",
+        24787
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 21889147,
+    "start": 1732054566,
+    "end": 1732590408
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2879,
+    "pse_peak_t": 1733582074,
+    "sam_peak": 1943,
+    "sam_peak_t": 1733580944,
+    "sam_start": 1733579548,
+    "sam_clear": 1733585601,
+    "sam_restore_h": 1.68,
+    "sam_hours_above": 1.68,
+    "sam_ep_peak": 1943,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-12-07 05:52",
+        "2024-12-07 07:33",
+        1943
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 4183,
+    "start": 1733579548,
+    "end": 1733585601
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 68008,
+    "pse_peak_t": 1734213146,
+    "sam_peak": 1671,
+    "sam_peak_t": 1734210961,
+    "pse_start": 1734187948,
+    "pse_clear": 1734273255,
+    "pse_restore_h": 23.7,
+    "pse_hours_above": 23.7,
+    "pse_ep_peak": 68008,
+    "sam_start": 1734210961,
+    "sam_clear": 1734231487,
+    "sam_restore_h": 5.7,
+    "sam_hours_above": 5.7,
+    "sam_ep_peak": 1671,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-12-14 13:16",
+        "2024-12-14 18:58",
+        1671
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 736455,
+    "start": 1734187948,
+    "end": 1734273255
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 62944,
+    "pse_peak_t": 1734537153,
+    "sam_peak": 3532,
+    "sam_peak_t": 1734532546,
+    "pse_start": 1734513397,
+    "pse_clear": 1734578462,
+    "pse_restore_h": 18.07,
+    "pse_hours_above": 15.21,
+    "pse_ep_peak": 62944,
+    "sam_start": 1734529950,
+    "sam_clear": 1734570981,
+    "sam_restore_h": 11.4,
+    "sam_hours_above": 11.07,
+    "sam_ep_peak": 3532,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-12-18 05:52",
+        "2024-12-18 17:16",
+        3532
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 421690,
+    "start": 1734513397,
+    "end": 1734578462
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 11878,
+    "pse_peak_t": 1735022253,
+    "sam_peak": 6885,
+    "sam_peak_t": 1735022253,
+    "pse_start": 1735017357,
+    "pse_clear": 1735049744,
+    "pse_restore_h": 9.0,
+    "pse_hours_above": 9.0,
+    "pse_ep_peak": 11878,
+    "sam_start": 1735011374,
+    "sam_clear": 1735049744,
+    "sam_restore_h": 10.66,
+    "sam_hours_above": 10.66,
+    "sam_ep_peak": 6885,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2024-12-23 19:36",
+        "2024-12-24 06:15",
+        6885
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 74940,
+    "start": 1735011374,
+    "end": 1735049744
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1184,
+    "pse_peak_t": 1739975710,
+    "sam_peak": 1112,
+    "sam_peak_t": 1739976747,
+    "sam_start": 1739974562,
+    "sam_clear": 1739983023,
+    "sam_restore_h": 2.35,
+    "sam_hours_above": 2.35,
+    "sam_ep_peak": 1112,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-02-19 06:16",
+        "2025-02-19 08:37",
+        1112
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 2783,
+    "start": 1739974562,
+    "end": 1739983023
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 112062,
+    "pse_peak_t": 1740503788,
+    "sam_peak": 4477,
+    "sam_peak_t": 1740511969,
+    "pse_start": 1740450820,
+    "pse_clear": 1740645385,
+    "pse_restore_h": 54.05,
+    "pse_hours_above": 53.64,
+    "pse_ep_peak": 112062,
+    "sam_start": 1740485878,
+    "sam_clear": 1740574849,
+    "sam_restore_h": 24.71,
+    "sam_hours_above": 24.71,
+    "sam_ep_peak": 4477,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-02-25 04:17",
+        "2025-02-26 05:00",
+        4477
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 2397271,
+    "start": 1740450820,
+    "end": 1740645385
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1169,
+    "pse_peak_t": 1743822400,
+    "sam_peak": 1139,
+    "sam_peak_t": 1743822400,
+    "sam_start": 1743822400,
+    "sam_clear": 1743823329,
+    "sam_restore_h": 0.26,
+    "sam_hours_above": 0.26,
+    "sam_ep_peak": 1139,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-04-04 20:06",
+        "2025-04-04 20:22",
+        1139
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 311,
+    "start": 1743822400,
+    "end": 1743823329
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1720,
+    "pse_peak_t": 1747531015,
+    "sam_peak": 1004,
+    "sam_peak_t": 1747509344,
+    "sam_start": 1747507950,
+    "sam_clear": 1747534492,
+    "sam_restore_h": 7.37,
+    "sam_hours_above": 1.97,
+    "sam_ep_peak": 1004,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-05-17 11:52",
+        "2025-05-17 19:14",
+        1004
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 6200,
+    "start": 1747507950,
+    "end": 1747534492
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2402,
+    "pse_peak_t": 1751304932,
+    "sam_peak": 1972,
+    "sam_peak_t": 1751300238,
+    "sam_start": 1751300238,
+    "sam_clear": 1751309696,
+    "sam_restore_h": 2.63,
+    "sam_hours_above": 2.24,
+    "sam_ep_peak": 1972,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-06-30 09:17",
+        "2025-06-30 11:54",
+        1972
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 5210,
+    "start": 1751300238,
+    "end": 1751309696
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 8508,
+    "pse_peak_t": 1753024593,
+    "sam_peak": 8115,
+    "sam_peak_t": 1753032945,
+    "pse_start": 1753024593,
+    "pse_clear": 1753035443,
+    "pse_restore_h": 3.01,
+    "pse_hours_above": 3.01,
+    "pse_ep_peak": 8508,
+    "sam_start": 1753024593,
+    "sam_clear": 1753038951,
+    "sam_restore_h": 3.99,
+    "sam_hours_above": 3.99,
+    "sam_ep_peak": 8115,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-07-20 08:16",
+        "2025-07-20 12:15",
+        8115
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 27187,
+    "start": 1753024593,
+    "end": 1753038951
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1754,
+    "pse_peak_t": 1753205875,
+    "sam_peak": 1588,
+    "sam_peak_t": 1753203382,
+    "sam_start": 1753201045,
+    "sam_clear": 1753211796,
+    "sam_restore_h": 2.99,
+    "sam_hours_above": 2.99,
+    "sam_ep_peak": 1588,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-07-22 09:17",
+        "2025-07-22 12:16",
+        1588
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 4352,
+    "start": 1753201045,
+    "end": 1753211796
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 174971,
+    "pse_peak_t": 1761465149,
+    "sam_peak": 6548,
+    "sam_peak_t": 1761462968,
+    "pse_start": 1761401754,
+    "pse_clear": 1761611692,
+    "pse_restore_h": 58.32,
+    "pse_hours_above": 56.67,
+    "pse_ep_peak": 174971,
+    "sam_start": 1761441417,
+    "sam_clear": 1761558752,
+    "sam_restore_h": 32.59,
+    "sam_hours_above": 32.59,
+    "sam_ep_peak": 6548,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2025-10-25 18:16",
+        "2025-10-27 02:52",
+        6548
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 3688688,
+    "start": 1761401754,
+    "end": 1761611692
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 155849,
+    "pse_peak_t": 1765968027,
+    "sam_peak": 3,
+    "sam_peak_t": 1765993100,
+    "pse_start": 1765937607,
+    "pse_clear": 1766188345,
+    "pse_restore_h": 69.65,
+    "pse_hours_above": 62.62,
+    "pse_ep_peak": 155849,
+    "gaps": [],
+    "pse_cust_hours": 3268434,
+    "start": 1765937607,
+    "end": 1766188345
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 79300,
+    "pse_peak_t": 1773297020,
+    "sam_peak": 2251,
+    "sam_peak_t": 1773451270,
+    "pse_start": 1773278247,
+    "pse_clear": 1773539237,
+    "pse_restore_h": 72.5,
+    "pse_hours_above": 63.0,
+    "pse_ep_peak": 79300,
+    "sam_start": 1773428701,
+    "sam_clear": 1773503760,
+    "sam_restore_h": 20.85,
+    "sam_hours_above": 20.32,
+    "sam_ep_peak": 2251,
+    "sam_episodes": 2,
+    "sam_episodes_list": [
+      [
+        "2026-03-11 18:17",
+        "2026-03-12 09:48",
+        2149
+      ],
+      [
+        "2026-03-13 12:05",
+        "2026-03-14 08:56",
+        2251
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 1575266,
+    "start": 1773278247,
+    "end": 1773539237
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 5997,
+    "pse_peak_t": 1774385136,
+    "sam_peak": 2257,
+    "sam_peak_t": 1774387334,
+    "pse_start": 1774385136,
+    "pse_clear": 1774386196,
+    "pse_restore_h": 0.29,
+    "pse_hours_above": 0.29,
+    "pse_ep_peak": 5997,
+    "sam_start": 1774385136,
+    "sam_clear": 1774390709,
+    "sam_restore_h": 1.55,
+    "sam_hours_above": 1.55,
+    "sam_ep_peak": 2257,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-03-24 13:45",
+        "2026-03-24 15:18",
+        2257
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 6089,
+    "start": 1774385136,
+    "end": 1774390709
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 2635,
+    "pse_peak_t": 1774471513,
+    "sam_peak": 1867,
+    "sam_peak_t": 1774471513,
+    "sam_start": 1774471513,
+    "sam_clear": 1774475121,
+    "sam_restore_h": 1.0,
+    "sam_hours_above": 1.0,
+    "sam_ep_peak": 1867,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-03-25 13:45",
+        "2026-03-25 14:45",
+        1867
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 2387,
+    "start": 1774471513,
+    "end": 1774475121
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 5429,
+    "pse_peak_t": 1780464650,
+    "sam_peak": 5260,
+    "sam_peak_t": 1780464650,
+    "pse_start": 1780464650,
+    "pse_clear": 1780471481,
+    "pse_restore_h": 1.9,
+    "pse_hours_above": 1.9,
+    "pse_ep_peak": 5429,
+    "sam_start": 1780464650,
+    "sam_clear": 1780471481,
+    "sam_restore_h": 1.9,
+    "sam_hours_above": 1.9,
+    "sam_ep_peak": 5260,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-06-02 22:30",
+        "2026-06-03 00:24",
+        5260
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 14994,
+    "start": 1780464650,
+    "end": 1780471481
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 4695,
+    "pse_peak_t": 1787439332,
+    "sam_peak": 3588,
+    "sam_peak_t": 1787438290,
+    "sam_start": 1787435707,
+    "sam_clear": 1787442890,
+    "sam_restore_h": 2.0,
+    "sam_hours_above": 2.0,
+    "sam_ep_peak": 3588,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-08-22 14:55",
+        "2026-08-22 16:54",
+        3588
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 9661,
+    "start": 1787435707,
+    "end": 1787442890
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 60422,
+    "pse_peak_t": 1790363909,
+    "sam_peak": 0,
+    "sam_peak_t": 1790350597,
+    "pse_start": 1790353551,
+    "pse_clear": 1790458457,
+    "pse_restore_h": 29.14,
+    "pse_hours_above": 29.14,
+    "pse_ep_peak": 60422,
+    "gaps": [],
+    "pse_cust_hours": 890929,
+    "start": 1790353551,
+    "end": 1790458457
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 3813,
+    "pse_peak_t": 1790513696,
+    "sam_peak": 1832,
+    "sam_peak_t": 1790513696,
+    "sam_start": 1790513696,
+    "sam_clear": 1790581256,
+    "sam_restore_h": 18.77,
+    "sam_hours_above": 18.77,
+    "sam_ep_peak": 1832,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-09-27 05:54",
+        "2026-09-28 00:40",
+        1832
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 26424,
+    "start": 1790513696,
+    "end": 1790581256
+  },
+  {
+    "kind": "sammamish",
+    "pse_peak": 1607,
+    "pse_peak_t": 1793098507,
+    "sam_peak": 1261,
+    "sam_peak_t": 1793097620,
+    "sam_start": 1793096658,
+    "sam_clear": 1793132261,
+    "sam_restore_h": 9.89,
+    "sam_hours_above": 9.89,
+    "sam_ep_peak": 1261,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-10-27 03:24",
+        "2026-10-27 13:17",
+        1261
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 7817,
+    "start": 1793096658,
+    "end": 1793132261
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 29071,
+    "pse_peak_t": 1794115983,
+    "sam_peak": 3165,
+    "sam_peak_t": 1794120742,
+    "pse_start": 1794102744,
+    "pse_clear": 1794168788,
+    "pse_restore_h": 18.35,
+    "pse_hours_above": 18.35,
+    "pse_ep_peak": 29071,
+    "sam_start": 1794114847,
+    "sam_clear": 1794172343,
+    "sam_restore_h": 15.97,
+    "sam_hours_above": 15.97,
+    "sam_ep_peak": 3165,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-11-07 21:14",
+        "2026-11-08 13:12",
+        3165
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 269412,
+    "start": 1794102744,
+    "end": 1794172343
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 25903,
+    "pse_peak_t": 1796767992,
+    "sam_peak": 4957,
+    "sam_peak_t": 1796762035,
+    "pse_start": 1796759544,
+    "pse_clear": 1796794609,
+    "pse_restore_h": 9.74,
+    "pse_hours_above": 9.74,
+    "pse_ep_peak": 25903,
+    "sam_start": 1796758381,
+    "sam_clear": 1796784743,
+    "sam_restore_h": 7.32,
+    "sam_hours_above": 3.96,
+    "sam_ep_peak": 4957,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-12-08 11:33",
+        "2026-12-08 18:52",
+        4957
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 109148,
+    "start": 1796758381,
+    "end": 1796794609
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 86403,
+    "pse_peak_t": 1796932344,
+    "sam_peak": 95,
+    "sam_peak_t": 1796933797,
+    "pse_start": 1796912383,
+    "pse_clear": 1796966349,
+    "pse_restore_h": 14.99,
+    "pse_hours_above": 14.43,
+    "pse_ep_peak": 86403,
+    "gaps": [],
+    "pse_cust_hours": 556238,
+    "start": 1796912383,
+    "end": 1796966349
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 305344,
+    "pse_peak_t": 1797834553,
+    "sam_peak": 21786,
+    "sam_peak_t": 1797866060,
+    "pse_start": 1797792748,
+    "pse_clear": 1798218788,
+    "pse_restore_h": 118.34,
+    "pse_hours_above": 112.37,
+    "pse_ep_peak": 305344,
+    "sam_start": 1797810844,
+    "sam_clear": 1798179746,
+    "sam_restore_h": 102.47,
+    "sam_hours_above": 101.17,
+    "sam_ep_peak": 21786,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-12-20 15:54",
+        "2026-12-24 22:22",
+        21786
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 10861083,
+    "start": 1797792748,
+    "end": 1798218788
+  },
+  {
+    "kind": "pse-major",
+    "pse_peak": 59166,
+    "pse_peak_t": 1798295569,
+    "sam_peak": 26011,
+    "sam_peak_t": 1798295569,
+    "pse_start": 1798281192,
+    "pse_clear": 1798353479,
+    "pse_restore_h": 20.08,
+    "pse_hours_above": 20.08,
+    "pse_ep_peak": 59166,
+    "sam_start": 1798284781,
+    "sam_clear": 1798337923,
+    "sam_restore_h": 14.76,
+    "sam_hours_above": 14.76,
+    "sam_ep_peak": 26011,
+    "sam_episodes": 1,
+    "sam_episodes_list": [
+      [
+        "2026-12-26 03:33",
+        "2026-12-26 18:18",
+        26011
+      ]
+    ],
+    "gaps": [],
+    "pse_cust_hours": 638678,
+    "start": 1798281192,
+    "end": 1798353479
+  }
+]
